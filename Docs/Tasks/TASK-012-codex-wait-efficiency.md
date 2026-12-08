@@ -1,0 +1,5 @@
+# TASK-012 Review Codex-to-AgentSync wait efficiency
+
+Investigate how to let Codex wait for agent completion with fewer model turns and less context churn. This is a source review and recommendation task. Inspect Docs/Architecture.md D25/D28, the current Codex delegation skill and packaged copy, mcp_server.py, completion.py, and their tests. Examine current client/server timeouts, stdio handling, polling, multiple concurrent delegations, Windows and POSIX behavior, and failure handling. Consider improvements that fit at the caller today, and separately evaluate maintainable server/skill changes. Do not assume Codex supports a particular progress or notifications feature unless current evidence supports it. Note what needs validation and distinguish local wall time from model token usage.
+
+Deliver a ranked recommendation with concrete file changes, tradeoffs, compatibility and tests. The only file you may write is Docs/Handoffs/TASK-012-codex-wait-efficiency.md. Do not change code, configuration, architecture or packaged skills, do not publish or delegate. Use agent-sync finish after writing the handoff.

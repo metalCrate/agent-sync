@@ -1,0 +1,5 @@
+# TASK-016 Opt-in Windows delegated console auto-close
+
+Implement the first phase of TASK-013. Use a user-controlled environment opt-in for an AgentSync-spawned Windows console. Skip the final pause only when Claude has exited successfully and the same delegation has a real completion report. Never infer exit from a finish event or terminate an active process. Keep error/missing-report/manual-terminal behavior and default pause semantics. Make the report lookup read-only and preserve the original exit/failure if the lookup fails. Check launcher behavior under the MCP and CLI entry points. Cover reporting, exit code, disabled opt-in, missing/error report, and POSIX/manual launch behavior in focused tests.
+
+Allowed files: src/agent_sync/delegate.py, src/agent_sync/completion.py, tests/test_delegate.py, tests/test_completion.py, Docs/Handoffs/TASK-016-delegated-console-auto-close.md. Do not edit locks, MCP, CLI, README, architecture, other files, commit, publish, or delegate. Run focused pytest and record results, opt-in syntax, and live verification limitations, then agent-sync finish. Runtime stdlib only, Windows/POSIX, no network/LLM calls.

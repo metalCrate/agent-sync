@@ -1,0 +1,5 @@
+# TASK-013 Review agent lifecycle and scheduling
+
+Assess automatic closing of finished delegated agent consoles and a fair queue when the QwenCloud provider is at its concurrency limit. Inspect Docs/Architecture.md D24–D29, delegate.py, locks.py, completion.py, main_session.py, mcp_server.py, and relevant tests. Separate a completion report from process exit and slot release. Evaluate safe opt-in closure, preserving exit errors and review time, and queue identity, ordering, cancellation, crash recovery, visibility, and Windows/POSIX differences. Assess Claude Code in-session subagents versus nested AgentSync delegations. Explain D24 and the capacity deadlock risk if a parent holds a slot while waiting for a same-provider child. Compare bounded top-level fan-out and any longer-term architecture changes. Recommend a phased design with file-level changes, acceptance checks, and tradeoffs.
+
+Analysis only. Write only Docs/Handoffs/TASK-013-agent-lifecycle-and-scheduling.md. Do not edit architecture or implementation, launch other agents, or publish externally. Report source evidence, assumptions, and limitations, then use agent-sync finish.
