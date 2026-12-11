@@ -12,6 +12,9 @@ supporting sources, and the date it was last checked.
 | [Export evidence pilot](export-evidence-pilot.md) | A checked conclusion about preserving evidence when moving project knowledge |
 | [Export format 2 verification](export-evidence-v2.md) | Repeat checks after original fingerprints were added to exports |
 
+Use [the browser or desktop importer](../Moldarium.md#import-a-downloaded-research-report)
+to copy an external report into this workspace's `Docs/Reports/` folder.
+
 ## Find or record a conclusion
 
 From the repository root, open a separate MCP connection to this workspace
